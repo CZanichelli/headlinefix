@@ -25,9 +25,10 @@ Vite, React 19, TypeScript, Tailwind v4 (`@tailwindcss/vite`), React Router, `@s
 - `src/components/Layout.tsx` – header and outlet
 - `src/lib/supabase.ts` – client
 - `src/index.css` – colors as CSS variables on `:root`
+- `api/rewrite.ts` – Vercel function `POST /api/rewrite` (Bearer `HEADLINEFIX_API_KEY`, server-only Vercel env var), used by Ordana's hosted mini-app
 - `supabase/schema.sql` – `usage_events` table, RLS (own rows only, 20/month cap on insert)
 
 ## Rules
 
 - Rewrites stay rule-based, no AI or network calls.
-- Out of scope for now: widget/embed/iframe/partner API code, real payments.
+- Out of scope for now: widget/embed/iframe code, real payments. The only partner API is `/api/rewrite`.
